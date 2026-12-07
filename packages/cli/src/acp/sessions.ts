@@ -1,11 +1,11 @@
 import { isDeepStrictEqual } from "node:util"
 import type { McpServer, SessionConfigOption } from "@agentclientprotocol/sdk"
-import type { OpenCodeClient, OpenCodeEvent } from "@opencode/client/effect"
-import { Goal } from "@opencode/schema/goal"
-import { Mcp } from "@opencode/schema/mcp"
-import type { Model } from "@opencode/schema/model"
-import type { Session } from "@opencode/schema/session"
-import { FSUtil } from "@opencode/util/fs-util"
+import type { KeLeCodeClient, KeLeCodeEvent } from "@KeLeCode/client/effect"
+import { Goal } from "@KeLeCode/schema/goal"
+import { Mcp } from "@KeLeCode/schema/mcp"
+import type { Model } from "@KeLeCode/schema/model"
+import type { Session } from "@KeLeCode/schema/session"
+import { FSUtil } from "@KeLeCode/util/fs-util"
 import { Cause, Deferred, Effect, Exit, Queue, Ref, Scope, Stream } from "effect"
 import type { ACPCatalog, Catalog } from "./catalog"
 import { ACPClient } from "./client"
@@ -51,13 +51,13 @@ type McpState = {
   readonly registered: Map<string, Mcp.ServerConfig>
 }
 
-const GoalMeta = "opencode/goal"
+const GoalMeta = "KeLeCode/goal"
 
-type SelectedEvent = Extract<OpenCodeEvent, { type: "session.model.selected" | "session.agent.selected" }>
-type ForwardedEvent = Extract<OpenCodeEvent, { type: "session.renamed" | "location.shutdown" }> | SelectedEvent
+type SelectedEvent = Extract<KeLeCodeEvent, { type: "session.model.selected" | "session.agent.selected" }>
+type ForwardedEvent = Extract<KeLeCodeEvent, { type: "session.renamed" | "location.shutdown" }> | SelectedEvent
 
 export const make = Effect.fnUntraced(function* (input: {
-  readonly client: OpenCodeClient
+  readonly client: KeLeCodeClient
   readonly connection: ACPConnection.Interface
   readonly catalog: ACPCatalog.Interface
 }) {

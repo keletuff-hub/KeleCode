@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
-  "name": "@opencode/server",
+  "name": "@kelecode/server",
   "version": "2.4.5",
   "type": "module",
   "license": "MIT",
@@ -30,17 +30,17 @@
   "dependencies": {
     "@effect/platform-node": "catalog:",
     "@effect/platform-node-shared": "catalog:",
-    "@opencode/core": "workspace:*",
-    "@opencode/protocol": "workspace:*",
-    "@opencode/schema": "workspace:*",
-    "@opencode/simulation": "workspace:*",
-    "@opencode/util": "workspace:*",
+    "@kelecode/core": "workspace:*",
+    "@kelecode/protocol": "workspace:*",
+    "@kelecode/schema": "workspace:*",
+    "@kelecode/simulation": "workspace:*",
+    "@kelecode/util": "workspace:*",
     "effect": "catalog:"
   },
   "devDependencies": {
-    "@opencode/pty": "0.6.0",
-    "@opencode/client": "workspace:*",
-    "@opencode/plugin": "workspace:*",
+    "@kelecode/pty": "0.6.0",
+    "@kelecode/client": "workspace:*",
+    "@kelecode/plugin": "workspace:*",
     "@tsconfig/bun": "catalog:",
     "@types/bun": "catalog:",
     "@typescript/native": "catalog:",

@@ -17,7 +17,7 @@ import { type Invocation, matchesAuthor } from "./author.js"
 import type { AutomationEvent } from "./event.js"
 
 export const TIMEOUT_MS = 30_000
-const MAX_OUTPUT_BYTES = 32 * 1024
+const MAX_OUTPUT_BYTES = 128 * 1024
 const CODE_LIMITS: CodeMode.ExecutionLimits = {
   timeoutMs: TIMEOUT_MS,
   maxOutputBytes: MAX_OUTPUT_BYTES,

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
-  "name": "@opencode/plugin-browser",
+  "name": "@kelecode/plugin-browser",
   "version": "2.4.5",
   "description": "OpenCode's desktop browser plugin",
   "type": "module",
@@ -33,9 +33,9 @@
     "test": "bun test"
   },
   "dependencies": {
-    "@opencode/plugin": "workspace:*",
-    "@opencode/schema": "workspace:*",
-    "@opencode/util": "workspace:*",
+    "@kelecode/plugin": "workspace:*",
+    "@kelecode/schema": "workspace:*",
+    "@kelecode/util": "workspace:*",
     "effect": "catalog:"
   },
   "devDependencies": {
